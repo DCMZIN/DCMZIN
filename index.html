@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mentor de Excelência</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">Sistema pessoal de aprendizagem</p>
+      <h1>Mentor de Excelência</h1>
+    </div>
+    <a class="skip" href="#diagnostico">Começar diagnóstico</a>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="missao-title">
+      <div>
+        <h2 id="missao-title">Informação → conhecimento → desempenho</h2>
+        <p>Uma ferramenta séria para estudar, praticar, medir, corrigir, organizar, revisar e evoluir.</p>
+      </div>
+      <div class="mission-card">
+        <strong>Regra central</strong>
+        <span>Desempenho &gt; decoração · Clareza &gt; complexidade · Função &gt; estética</span>
+      </div>
+    </section>
+
+    <section class="grid" aria-label="Áreas principais">
+      <article><h3>Início</h3><p>Próxima tarefa, revisão, provas, meta diária e progresso.</p></article>
+      <article><h3>Estudar</h3><p>Diagnóstico, estratégia 20/80, explicação, teste e reforço.</p></article>
+      <article><h3>Cursos</h3><p>Busca por oportunidades com diferença clara entre acesso gratuito e certificado pago.</p></article>
+      <article><h3>Simulados</h3><p>Criação, aplicação, correção e análise de padrões de erro.</p></article>
+      <article><h3>Vestibulares</h3><p>Edital, incidência, importância, domínio, questões e simulados.</p></article>
+      <article><h3>Evolução</h3><p>Dashboard por matéria, taxa de acertos, revisões e próxima prioridade.</p></article>
+    </section>
+
+    <section id="diagnostico" class="panel" aria-labelledby="diagnostico-title">
+      <div class="section-head">
+        <p class="eyebrow">Primeira interação</p>
+        <h2 id="diagnostico-title">Diagnóstico curto</h2>
+        <p>Responda seis perguntas. O plano inicial é gerado imediatamente.</p>
+      </div>
+
+      <form id="diagnostic-form" class="form">
+        <label>Quais matérias estuda?<textarea name="materias" required></textarea></label>
+        <label>Quais são seus objetivos?<textarea name="objetivos" required></textarea></label>
+        <label>Quais provas ou vestibulares pretende realizar?<textarea name="provas" required></textarea></label>
+        <label>Quais são suas maiores dificuldades?<textarea name="dificuldades" required></textarea></label>
+        <label>Quanto tempo consegue estudar por dia?<input name="tempo" required placeholder="Ex.: 2 horas" /></label>
+        <label>Quais habilidades deseja desenvolver além da escola?<textarea name="habilidades" required></textarea></label>
+        <button type="submit">Gerar plano inicial</button>
+      </form>
+    </section>
+
+    <section class="panel output" aria-live="polite">
+      <div class="section-head">
+        <p class="eyebrow">Plano inicial</p>
+        <h2>Aprender → praticar → medir → corrigir</h2>
+      </div>
+      <div id="plan-output" class="empty">Preencha o diagnóstico para criar sua primeira rota de estudo.</div>
+    </section>
+  </main>
+
+  <script src="src/mentor.js" type="module"></script>
+</body>
+</html>
